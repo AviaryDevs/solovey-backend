@@ -6,13 +6,13 @@ import (
 	"encoding/json"
 	"errors"
 
-	backendaudit "github.com/MalenkiySolovey/solovey-backend/audit"
+	backendaudit "github.com/AviaryDevs/solovey-backend/audit"
 	"strings"
 	"time"
 	"unicode/utf8"
 
-	"github.com/MalenkiySolovey/solovey-host/redact"
-	"github.com/MalenkiySolovey/solovey-backend/storage/model"
+	"github.com/AviaryDevs/solovey-backend/storage/model"
+	"github.com/AviaryDevs/solovey-host/redact"
 	"gorm.io/gorm"
 )
 

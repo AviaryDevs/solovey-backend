@@ -3,7 +3,7 @@ package model
 import (
 	"encoding/json"
 
-	entitytypes "github.com/MalenkiySolovey/solovey-backend/entityidentity"
+	entitytypes "github.com/AviaryDevs/solovey-backend/entityidentity"
 )
 
 type Endpoint struct {

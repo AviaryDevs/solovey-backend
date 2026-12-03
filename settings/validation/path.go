@@ -3,7 +3,7 @@ package validation
 import (
 	"strings"
 
-	settingcatalog "github.com/MalenkiySolovey/solovey-backend/settings/catalog"
+	settingcatalog "github.com/AviaryDevs/solovey-backend/settings/catalog"
 )
 
 func NormalizeURLPath(path string) string {

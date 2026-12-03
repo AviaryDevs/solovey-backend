@@ -3,10 +3,10 @@ package bootstrap
 import (
 	"os"
 
-	backendcrypto "github.com/MalenkiySolovey/solovey-backend/security/crypto"
-	passwordutil "github.com/MalenkiySolovey/solovey-backend/security/password"
-	settingcatalog "github.com/MalenkiySolovey/solovey-backend/settings/catalog"
-	"github.com/MalenkiySolovey/solovey-backend/storage/model"
+	backendcrypto "github.com/AviaryDevs/solovey-backend/security/crypto"
+	passwordutil "github.com/AviaryDevs/solovey-backend/security/password"
+	settingcatalog "github.com/AviaryDevs/solovey-backend/settings/catalog"
+	"github.com/AviaryDevs/solovey-backend/storage/model"
 	"gorm.io/gorm"
 )
 

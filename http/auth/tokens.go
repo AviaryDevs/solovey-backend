@@ -3,7 +3,7 @@ package auth
 import (
 	"strconv"
 
-	backendaudit "github.com/MalenkiySolovey/solovey-backend/audit"
+	backendaudit "github.com/AviaryDevs/solovey-backend/audit"
 
 	"github.com/gin-gonic/gin"
 )

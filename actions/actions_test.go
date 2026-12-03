@@ -3,8 +3,8 @@ package actions
 import (
 	"context"
 	"errors"
-	"github.com/MalenkiySolovey/solovey-host/hostref"
-	operationcoordination "github.com/MalenkiySolovey/solovey-host/operationref"
+	"github.com/AviaryDevs/solovey-host/hostref"
+	operationcoordination "github.com/AviaryDevs/solovey-host/operationref"
 	"strings"
 	"testing"
 )

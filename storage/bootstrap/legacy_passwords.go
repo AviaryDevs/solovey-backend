@@ -3,9 +3,9 @@ package bootstrap
 import (
 	"context"
 
-	backendcrypto "github.com/MalenkiySolovey/solovey-backend/security/crypto"
-	passwordutil "github.com/MalenkiySolovey/solovey-backend/security/password"
-	"github.com/MalenkiySolovey/solovey-backend/storage/model"
+	backendcrypto "github.com/AviaryDevs/solovey-backend/security/crypto"
+	passwordutil "github.com/AviaryDevs/solovey-backend/security/password"
+	"github.com/AviaryDevs/solovey-backend/storage/model"
 
 	"gorm.io/gorm"
 )

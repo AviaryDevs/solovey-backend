@@ -1,7 +1,7 @@
 package realtimehttp
 
 import (
-	panelsecurity "github.com/MalenkiySolovey/solovey-backend/security"
+	panelsecurity "github.com/AviaryDevs/solovey-backend/security"
 	"testing"
 )
 

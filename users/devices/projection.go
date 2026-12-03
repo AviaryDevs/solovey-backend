@@ -7,7 +7,7 @@ import (
 	"encoding/binary"
 	"net/netip"
 
-	"github.com/MalenkiySolovey/solovey-backend/storage/model"
+	"github.com/AviaryDevs/solovey-backend/storage/model"
 	"gorm.io/gorm"
 )
 

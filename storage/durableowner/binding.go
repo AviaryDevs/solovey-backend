@@ -10,11 +10,11 @@ import (
 	"sync"
 	"time"
 
-	"github.com/MalenkiySolovey/solovey-host/componenthost/durable"
-	"github.com/MalenkiySolovey/solovey-host/componenthost/manifest"
-	"github.com/MalenkiySolovey/solovey-host/hostref"
-	"github.com/MalenkiySolovey/solovey-backend/storage/model"
-	dbsqlite "github.com/MalenkiySolovey/solovey-backend/storage/sqlite"
+	"github.com/AviaryDevs/solovey-backend/storage/model"
+	dbsqlite "github.com/AviaryDevs/solovey-backend/storage/sqlite"
+	"github.com/AviaryDevs/solovey-host/componenthost/durable"
+	"github.com/AviaryDevs/solovey-host/componenthost/manifest"
+	"github.com/AviaryDevs/solovey-host/hostref"
 	"gorm.io/gorm"
 )
 

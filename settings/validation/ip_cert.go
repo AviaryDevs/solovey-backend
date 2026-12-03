@@ -7,8 +7,8 @@ import (
 	"strconv"
 	"strings"
 
-	"github.com/MalenkiySolovey/solovey-backend/security/ssrf"
-	settingcatalog "github.com/MalenkiySolovey/solovey-backend/settings/catalog"
+	"github.com/AviaryDevs/solovey-backend/security/ssrf"
+	settingcatalog "github.com/AviaryDevs/solovey-backend/settings/catalog"
 )
 
 func ValidateIPCertSettingInput(key string, value string) error {

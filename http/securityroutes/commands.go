@@ -3,13 +3,13 @@ package securityroutes
 
 import (
 	"context"
-	"github.com/MalenkiySolovey/solovey-backend/http/browser"
-	"github.com/MalenkiySolovey/solovey-backend/http/response"
-	panelsecurity "github.com/MalenkiySolovey/solovey-backend/security"
-	"github.com/MalenkiySolovey/solovey-backend/security/accounts"
-	"github.com/MalenkiySolovey/solovey-backend/security/mfa"
-	securitysessions "github.com/MalenkiySolovey/solovey-backend/security/sessions"
-	"github.com/MalenkiySolovey/solovey-backend/security/stepup"
+	"github.com/AviaryDevs/solovey-backend/http/browser"
+	"github.com/AviaryDevs/solovey-backend/http/response"
+	panelsecurity "github.com/AviaryDevs/solovey-backend/security"
+	"github.com/AviaryDevs/solovey-backend/security/accounts"
+	"github.com/AviaryDevs/solovey-backend/security/mfa"
+	securitysessions "github.com/AviaryDevs/solovey-backend/security/sessions"
+	"github.com/AviaryDevs/solovey-backend/security/stepup"
 	"github.com/gin-gonic/gin"
 )
 

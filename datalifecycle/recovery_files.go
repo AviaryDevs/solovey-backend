@@ -12,8 +12,8 @@ import (
 	"path/filepath"
 	"strings"
 
-	dbbackup "github.com/MalenkiySolovey/solovey-backend/storage/backup"
-	"github.com/MalenkiySolovey/solovey-backend/storage/model"
+	dbbackup "github.com/AviaryDevs/solovey-backend/storage/backup"
+	"github.com/AviaryDevs/solovey-backend/storage/model"
 	"gorm.io/gorm"
 )
 

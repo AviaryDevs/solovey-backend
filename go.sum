@@ -1,9 +1,9 @@
 filippo.io/edwards25519 v1.2.0 h1:crnVqOiS4jqYleHd9vaKZ+HKtHfllngJIiOpNpoJsjo=
 filippo.io/edwards25519 v1.2.0/go.mod h1:xzAOLCNug/yB62zG1bQ8uziwrIqIuxhctzJT18Q77mc=
-github.com/MalenkiySolovey/solovey-contracts v1.0.0 h1:me6uddB3lN19zfYkGp6iuOT46LOshbSelIECAt4Y7aY=
-github.com/MalenkiySolovey/solovey-contracts v1.0.0/go.mod h1:2fPj6/IiP0jvioVnW2OKurqGPwilJ+gcXNs74aX1VcI=
-github.com/MalenkiySolovey/solovey-host v0.10.0 h1:jZePH9C8Pq/ziw4OI6HdUr/6iuAPN5KiLZcdGplLcj8=
-github.com/MalenkiySolovey/solovey-host v0.10.0/go.mod h1:BUYlv5O5C9TrMoulPD+aNflUfPccG7N9DAJilI3itXI=
+github.com/AviaryDevs/solovey-contracts v1.0.2 h1:GI7m6Sir7gnGSZ9NnVPqXn3pq13b9CEM/h59GNR55C4=
+github.com/AviaryDevs/solovey-contracts v1.0.2/go.mod h1:/sD0TMlT8ySY/shQ+Cj4j8jxD/ZYzfXB0Z+pxaWngoU=
+github.com/AviaryDevs/solovey-host v0.12.10 h1:1q3jKjKbiK0tMFb8wRIozBh95oiGk05NkGpDj9tkKQ4=
+github.com/AviaryDevs/solovey-host v0.12.10/go.mod h1:iT3hTnspkhFPNJ2W3fu41plWmM4UAOcOytUHoytXDpk=
 github.com/bytedance/gopkg v0.1.3 h1:TPBSwH8RsouGCBcMBktLt1AymVo2TVsBVCY4b6TnZ/M=
 github.com/bytedance/gopkg v0.1.3/go.mod h1:576VvJ+eJgyCzdjS+c4+77QF3p7ubbtiKARP3TxducM=
 github.com/bytedance/sonic v1.15.0 h1:/PXeWFaR5ElNcVE84U0dOHjiMHQOwNIx3K4ymzh/uSE=

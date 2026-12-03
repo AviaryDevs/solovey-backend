@@ -1,6 +1,6 @@
 package schema
 
-import settingcatalog "github.com/MalenkiySolovey/solovey-backend/settings/catalog"
+import settingcatalog "github.com/AviaryDevs/solovey-backend/settings/catalog"
 
 func ipCertFieldMetadata() []Field {
 	return []Field{

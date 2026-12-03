@@ -2,7 +2,7 @@
 package requestidentity
 
 import (
-	clientidentity "github.com/MalenkiySolovey/solovey-backend/security/clientidentity"
+	clientidentity "github.com/AviaryDevs/solovey-backend/security/clientidentity"
 	"github.com/gin-gonic/gin"
 )
 

@@ -8,10 +8,10 @@ import (
 	"sync"
 	"time"
 
-	ipmonitor "github.com/MalenkiySolovey/solovey-backend/accounting/ipmonitor"
-	entitytypes "github.com/MalenkiySolovey/solovey-backend/entityidentity"
-	"github.com/MalenkiySolovey/solovey-backend/storage/model"
-	dbsqlite "github.com/MalenkiySolovey/solovey-backend/storage/sqlite"
+	ipmonitor "github.com/AviaryDevs/solovey-backend/accounting/ipmonitor"
+	entitytypes "github.com/AviaryDevs/solovey-backend/entityidentity"
+	"github.com/AviaryDevs/solovey-backend/storage/model"
+	dbsqlite "github.com/AviaryDevs/solovey-backend/storage/sqlite"
 
 	"gorm.io/gorm"
 )

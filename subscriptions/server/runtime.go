@@ -11,9 +11,9 @@ import (
 	"sync/atomic"
 	"time"
 
-	"github.com/MalenkiySolovey/solovey-backend/http/databaseoperation"
-	domainmiddleware "github.com/MalenkiySolovey/solovey-backend/http/domain"
-	securitymiddleware "github.com/MalenkiySolovey/solovey-backend/http/security"
+	"github.com/AviaryDevs/solovey-backend/http/databaseoperation"
+	domainmiddleware "github.com/AviaryDevs/solovey-backend/http/domain"
+	securitymiddleware "github.com/AviaryDevs/solovey-backend/http/security"
 	"github.com/gin-contrib/gzip"
 	"github.com/gin-gonic/gin"
 )

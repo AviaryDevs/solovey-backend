@@ -1,8 +1,8 @@
 package realtimehttp
 
 import (
-	apprealtime "github.com/MalenkiySolovey/solovey-backend/realtime"
-	panelsecurity "github.com/MalenkiySolovey/solovey-backend/security"
+	apprealtime "github.com/AviaryDevs/solovey-backend/realtime"
+	panelsecurity "github.com/AviaryDevs/solovey-backend/security"
 
 	"github.com/gin-gonic/gin"
 )

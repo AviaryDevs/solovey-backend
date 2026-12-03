@@ -5,7 +5,7 @@ import (
 	"sync"
 	"time"
 
-	"github.com/MalenkiySolovey/solovey-backend/realtime"
+	"github.com/AviaryDevs/solovey-backend/realtime"
 )
 
 type Hooks struct {

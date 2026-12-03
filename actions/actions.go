@@ -10,7 +10,7 @@ import (
 	"errors"
 	"strings"
 
-	operationcoordination "github.com/MalenkiySolovey/solovey-host/operationref"
+	operationcoordination "github.com/AviaryDevs/solovey-host/operationref"
 )
 
 const (

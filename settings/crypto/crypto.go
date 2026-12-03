@@ -9,8 +9,8 @@ import (
 
 	"errors"
 	"fmt"
-	backendsecuritycrypto "github.com/MalenkiySolovey/solovey-backend/security/crypto"
-	"github.com/MalenkiySolovey/solovey-backend/security/secretbox"
+	backendsecuritycrypto "github.com/AviaryDevs/solovey-backend/security/crypto"
+	"github.com/AviaryDevs/solovey-backend/security/secretbox"
 )
 
 var (

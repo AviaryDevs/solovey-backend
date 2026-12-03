@@ -8,7 +8,7 @@ import (
 	"reflect"
 	"sync"
 
-	"github.com/MalenkiySolovey/solovey-host/componenthost/manifest"
+	"github.com/AviaryDevs/solovey-host/componenthost/manifest"
 )
 
 var catalog = struct {

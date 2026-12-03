@@ -9,9 +9,9 @@ import (
 	"sync"
 	"time"
 
-	"github.com/MalenkiySolovey/solovey-backend/audit"
-	"github.com/MalenkiySolovey/solovey-backend/http/response"
-	panelsecurity "github.com/MalenkiySolovey/solovey-backend/security"
+	"github.com/AviaryDevs/solovey-backend/audit"
+	"github.com/AviaryDevs/solovey-backend/http/response"
+	panelsecurity "github.com/AviaryDevs/solovey-backend/security"
 	"github.com/gin-gonic/gin"
 )
 

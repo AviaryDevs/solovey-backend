@@ -8,8 +8,8 @@ import (
 	"strings"
 	"testing"
 
-	"github.com/MalenkiySolovey/solovey-host/secretref"
-	"github.com/MalenkiySolovey/solovey-backend/security/secretbox"
+	"github.com/AviaryDevs/solovey-backend/security/secretbox"
+	"github.com/AviaryDevs/solovey-host/secretref"
 )
 
 func credentialFixture(t *testing.T) (secretref.Access, *secretbox.Box, string) {

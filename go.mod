@@ -1,10 +1,10 @@
-module github.com/MalenkiySolovey/solovey-backend
+module github.com/AviaryDevs/solovey-backend
 
 go 1.26.11
 
 require (
-	github.com/MalenkiySolovey/solovey-contracts v1.0.0
-	github.com/MalenkiySolovey/solovey-host v0.10.0
+	github.com/AviaryDevs/solovey-contracts v1.0.2
+	github.com/AviaryDevs/solovey-host v0.12.10
 	github.com/coder/websocket v1.8.14
 	github.com/gin-contrib/sessions v1.1.0
 	github.com/gin-gonic/gin v1.12.0

@@ -1,8 +1,8 @@
 package validation
 
 import (
-	settingcatalog "github.com/MalenkiySolovey/solovey-backend/settings/catalog"
-	settingsschema "github.com/MalenkiySolovey/solovey-backend/settings/schema"
+	settingcatalog "github.com/AviaryDevs/solovey-backend/settings/catalog"
+	settingsschema "github.com/AviaryDevs/solovey-backend/settings/schema"
 	"testing"
 )
 

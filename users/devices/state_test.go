@@ -7,8 +7,8 @@ import (
 	"net/netip"
 	"testing"
 
-	"github.com/MalenkiySolovey/solovey-backend/security/secretbox"
-	"github.com/MalenkiySolovey/solovey-backend/storage/model"
+	"github.com/AviaryDevs/solovey-backend/security/secretbox"
+	"github.com/AviaryDevs/solovey-backend/storage/model"
 	"gorm.io/driver/sqlite"
 	"gorm.io/gorm"
 )

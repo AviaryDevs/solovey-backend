@@ -5,8 +5,8 @@ import (
 	"strconv"
 	"time"
 
-	backendaudit "github.com/MalenkiySolovey/solovey-backend/audit"
-	panelsecurity "github.com/MalenkiySolovey/solovey-backend/security"
+	backendaudit "github.com/AviaryDevs/solovey-backend/audit"
+	panelsecurity "github.com/AviaryDevs/solovey-backend/security"
 
 	"github.com/gin-gonic/gin"
 )

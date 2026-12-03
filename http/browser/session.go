@@ -5,12 +5,12 @@ import (
 	"errors"
 	"time"
 
-	"github.com/MalenkiySolovey/solovey-backend/http/requestidentity"
-	panelsecurity "github.com/MalenkiySolovey/solovey-backend/security"
-	backendcrypto "github.com/MalenkiySolovey/solovey-backend/security/crypto"
-	securitysessions "github.com/MalenkiySolovey/solovey-backend/security/sessions"
-	"github.com/MalenkiySolovey/solovey-backend/storage/model"
-	dbsqlite "github.com/MalenkiySolovey/solovey-backend/storage/sqlite"
+	"github.com/AviaryDevs/solovey-backend/http/requestidentity"
+	panelsecurity "github.com/AviaryDevs/solovey-backend/security"
+	backendcrypto "github.com/AviaryDevs/solovey-backend/security/crypto"
+	securitysessions "github.com/AviaryDevs/solovey-backend/security/sessions"
+	"github.com/AviaryDevs/solovey-backend/storage/model"
+	dbsqlite "github.com/AviaryDevs/solovey-backend/storage/sqlite"
 
 	"github.com/gin-contrib/sessions"
 	"github.com/gin-gonic/gin"

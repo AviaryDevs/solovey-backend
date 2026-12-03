@@ -1,7 +1,7 @@
 // Package audit owns Panel audit record values without storage or queue authority.
 package audit
 
-import hostaudit "github.com/MalenkiySolovey/solovey-host/auditrecord"
+import hostaudit "github.com/AviaryDevs/solovey-host/auditrecord"
 
 const (
 	SeverityInfo      = "info"

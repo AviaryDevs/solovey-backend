@@ -1,6 +1,6 @@
 package store
 
-import "github.com/MalenkiySolovey/solovey-backend/storage/model"
+import "github.com/AviaryDevs/solovey-backend/storage/model"
 
 // History queries existing redacted events; it grants no write or prune authority.
 type History interface {

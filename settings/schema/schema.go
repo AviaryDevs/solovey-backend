@@ -3,7 +3,7 @@ package schema
 import (
 	"strings"
 
-	settingcatalog "github.com/MalenkiySolovey/solovey-backend/settings/catalog"
+	settingcatalog "github.com/AviaryDevs/solovey-backend/settings/catalog"
 )
 
 const SecretPresenceSuffix = "HasSecret"

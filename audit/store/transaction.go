@@ -1,7 +1,7 @@
 package store
 
 import (
-	auditrecord "github.com/MalenkiySolovey/solovey-backend/audit/record"
+	auditrecord "github.com/AviaryDevs/solovey-backend/audit/record"
 	"gorm.io/gorm"
 )
 

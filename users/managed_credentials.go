@@ -6,13 +6,13 @@ import (
 	"errors"
 	"reflect"
 
-	clientfacts "github.com/MalenkiySolovey/solovey-host/subscriptions/clientfacts"
-	"github.com/MalenkiySolovey/solovey-backend/storage/jsonvalue"
-	"github.com/MalenkiySolovey/solovey-backend/storage/model"
-	"github.com/MalenkiySolovey/solovey-backend/users/credentials"
-	clientdevices "github.com/MalenkiySolovey/solovey-backend/users/devices"
+	"github.com/AviaryDevs/solovey-backend/storage/jsonvalue"
+	"github.com/AviaryDevs/solovey-backend/storage/model"
+	"github.com/AviaryDevs/solovey-backend/users/credentials"
+	clientdevices "github.com/AviaryDevs/solovey-backend/users/devices"
+	clientfacts "github.com/AviaryDevs/solovey-host/subscriptions/clientfacts"
 
-	"github.com/MalenkiySolovey/solovey-backend/security/secretbox"
+	"github.com/AviaryDevs/solovey-backend/security/secretbox"
 	"gorm.io/gorm"
 )
 

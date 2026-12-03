@@ -4,7 +4,7 @@ import (
 	"bytes"
 	"crypto/sha256"
 	"crypto/subtle"
-	panelsecurity "github.com/MalenkiySolovey/solovey-backend/security"
+	panelsecurity "github.com/AviaryDevs/solovey-backend/security"
 	"sort"
 	"sync"
 	"time"

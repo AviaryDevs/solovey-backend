@@ -7,8 +7,8 @@ import (
 	"encoding/hex"
 	"encoding/json"
 
-	"github.com/MalenkiySolovey/solovey-host/subscriptions/clientfacts"
-	backendcrypto "github.com/MalenkiySolovey/solovey-backend/security/crypto"
+	backendcrypto "github.com/AviaryDevs/solovey-backend/security/crypto"
+	"github.com/AviaryDevs/solovey-host/subscriptions/clientfacts"
 )
 
 // Generate belongs to the existing Users assignment/rotation operation. The

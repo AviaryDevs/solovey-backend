@@ -1,11 +1,11 @@
 package subscriptions
 
 import (
-	"github.com/MalenkiySolovey/solovey-backend/storage/model"
+	"github.com/AviaryDevs/solovey-backend/storage/model"
 	"time"
 
-	dbsqlite "github.com/MalenkiySolovey/solovey-backend/storage/sqlite"
-	subserver "github.com/MalenkiySolovey/solovey-backend/subscriptions/server"
+	dbsqlite "github.com/AviaryDevs/solovey-backend/storage/sqlite"
+	subserver "github.com/AviaryDevs/solovey-backend/subscriptions/server"
 
 	"github.com/gin-gonic/gin"
 )

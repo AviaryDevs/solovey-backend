@@ -3,8 +3,8 @@ package backup
 
 import (
 	"context"
-	componentmanifest "github.com/MalenkiySolovey/solovey-host/componenthost/manifest"
-	dbsqlite "github.com/MalenkiySolovey/solovey-backend/storage/sqlite"
+	dbsqlite "github.com/AviaryDevs/solovey-backend/storage/sqlite"
+	componentmanifest "github.com/AviaryDevs/solovey-host/componenthost/manifest"
 )
 
 const MaxRestoreBytes = int64(512 << 20)

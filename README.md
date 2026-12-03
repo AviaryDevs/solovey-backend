@@ -8,7 +8,7 @@ The frontend HTTP runtime accepts the Product-selected fs.FS bundle, validates i
 
 The Product composes the library into its existing executable. Component lifecycle, network configuration, privileged operations, frontend assets and signed Product updates remain with their semantic owners. Data lifecycle receives narrow installed-owner, backup and resource-admission ports; it uses the existing Panel database authority.
 
-The module path is `github.com/MalenkiySolovey/solovey-backend`. Its accepted shared interfaces are `solovey-host v0.10.0` and `solovey-contracts v1.0.0`. Consumers select an immutable accepted module version. Repository separation does not require another daemon or listener.
+Use `github.com/AviaryDevs/solovey-backend` with the Contracts and Host versions pinned in [`go.mod`](go.mod). Existing Backend tags through `v0.1.5` retain their original module paths. Pin an exact version and migrate all first-party imports together; do not mix the two module paths in one build. Repository separation does not require another daemon or listener.
 
 For source qualification, use Go 1.26.11 with cgo enabled:
 

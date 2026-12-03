@@ -4,12 +4,12 @@ package realtimehttp
 import (
 	"context"
 	"encoding/json"
-	panelsecurity "github.com/MalenkiySolovey/solovey-backend/security"
+	panelsecurity "github.com/AviaryDevs/solovey-backend/security"
 	"net/http"
 	"time"
 
-	realtime "github.com/MalenkiySolovey/solovey-backend/realtime"
-	dbsqlite "github.com/MalenkiySolovey/solovey-backend/storage/sqlite"
+	realtime "github.com/AviaryDevs/solovey-backend/realtime"
+	dbsqlite "github.com/AviaryDevs/solovey-backend/storage/sqlite"
 
 	"github.com/coder/websocket"
 	"github.com/gin-gonic/gin"

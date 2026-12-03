@@ -1,6 +1,6 @@
 package operationcoordination
 
-import canonical "github.com/MalenkiySolovey/solovey-host/operationref"
+import canonical "github.com/AviaryDevs/solovey-host/operationref"
 
 type Reference = canonical.Reference
 type Outcome = canonical.Outcome

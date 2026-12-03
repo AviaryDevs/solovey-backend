@@ -1,6 +1,6 @@
 package entityidentity
 
-import panelsecurity "github.com/MalenkiySolovey/solovey-backend/security"
+import panelsecurity "github.com/AviaryDevs/solovey-backend/security"
 
 // VPNUserID and PanelAccountID are distinct adapters over existing local storage
 // identities. They allocate no IDs and are not cross-Host transport identities.

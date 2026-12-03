@@ -3,7 +3,7 @@ package server
 import (
 	"time"
 
-	"github.com/MalenkiySolovey/solovey-backend/http/ratelimit"
+	"github.com/AviaryDevs/solovey-backend/http/ratelimit"
 )
 
 const (

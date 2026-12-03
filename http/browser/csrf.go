@@ -9,10 +9,10 @@ import (
 	"strings"
 	"time"
 
-	"github.com/MalenkiySolovey/solovey-backend/http/requestidentity"
-	panelsecurity "github.com/MalenkiySolovey/solovey-backend/security"
-	clientidentity "github.com/MalenkiySolovey/solovey-backend/security/clientidentity"
-	backendcrypto "github.com/MalenkiySolovey/solovey-backend/security/crypto"
+	"github.com/AviaryDevs/solovey-backend/http/requestidentity"
+	panelsecurity "github.com/AviaryDevs/solovey-backend/security"
+	clientidentity "github.com/AviaryDevs/solovey-backend/security/clientidentity"
+	backendcrypto "github.com/AviaryDevs/solovey-backend/security/crypto"
 
 	"github.com/gin-contrib/sessions"
 	"github.com/gin-gonic/gin"

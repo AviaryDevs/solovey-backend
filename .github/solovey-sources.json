@@ -1,0 +1,11 @@
+{
+  "version": 1,
+  "references": {
+    "backend.module": "github.com/AviaryDevs/solovey-backend",
+    "contracts.module": "github.com/AviaryDevs/solovey-contracts",
+    "host.module": "github.com/AviaryDevs/solovey-host",
+    "node.module": "github.com/AviaryDevs/solovey-node",
+    "product.module": "github.com/AviaryDevs/solovey-ui"
+  },
+  "registryProjectionSHA256": "c9d5c5a61460e446ee9e27e9736483f4ccd17033c0da95b444f4e2c7b10be4db"
+}

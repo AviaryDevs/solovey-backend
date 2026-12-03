@@ -4,7 +4,7 @@ import (
 	"net/http"
 	"strings"
 
-	"github.com/MalenkiySolovey/solovey-backend/http/requestidentity"
+	"github.com/AviaryDevs/solovey-backend/http/requestidentity"
 	"github.com/gin-gonic/gin"
 )
 

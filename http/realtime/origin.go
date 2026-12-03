@@ -1,13 +1,13 @@
 package realtimehttp
 
 import (
-	"github.com/MalenkiySolovey/solovey-backend/audit"
+	"github.com/AviaryDevs/solovey-backend/audit"
 	"net/http"
 	"net/url"
 	"strings"
 
-	securitymiddleware "github.com/MalenkiySolovey/solovey-backend/http/security"
-	clientidentity "github.com/MalenkiySolovey/solovey-backend/security/clientidentity"
+	securitymiddleware "github.com/AviaryDevs/solovey-backend/http/security"
+	clientidentity "github.com/AviaryDevs/solovey-backend/security/clientidentity"
 
 	"github.com/gin-gonic/gin"
 )

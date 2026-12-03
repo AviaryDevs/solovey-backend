@@ -5,7 +5,7 @@ import (
 	"fmt"
 	"sort"
 
-	"github.com/MalenkiySolovey/solovey-backend/storage/durableowner"
+	"github.com/AviaryDevs/solovey-backend/storage/durableowner"
 	"gorm.io/gorm"
 )
 
