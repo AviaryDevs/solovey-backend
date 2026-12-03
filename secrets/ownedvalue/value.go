@@ -11,9 +11,9 @@ import (
 	"errors"
 	"unicode/utf8"
 
-	"github.com/MalenkiySolovey/solovey-host/secretref"
-	"github.com/MalenkiySolovey/solovey-backend/security/secretbox"
-	"github.com/MalenkiySolovey/solovey-backend/storage/jsonvalue"
+	"github.com/AviaryDevs/solovey-backend/security/secretbox"
+	"github.com/AviaryDevs/solovey-backend/storage/jsonvalue"
+	"github.com/AviaryDevs/solovey-host/secretref"
 )
 
 const MaxValueBytes = 1 << 20

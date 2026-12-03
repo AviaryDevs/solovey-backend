@@ -1,6 +1,6 @@
 package validation
 
-import "github.com/MalenkiySolovey/solovey-backend/security/ssrf"
+import "github.com/AviaryDevs/solovey-backend/security/ssrf"
 
 func ValidateProxyURLValue(value string, storedSecretMarker string) error {
 	if value == "" || value == storedSecretMarker {

@@ -10,10 +10,10 @@ import (
 	"strings"
 	"time"
 
-	panelsecurity "github.com/MalenkiySolovey/solovey-backend/security"
-	backendsecuritycrypto "github.com/MalenkiySolovey/solovey-backend/security/crypto"
-	"github.com/MalenkiySolovey/solovey-backend/storage/model"
-	dbsqlite "github.com/MalenkiySolovey/solovey-backend/storage/sqlite"
+	panelsecurity "github.com/AviaryDevs/solovey-backend/security"
+	backendsecuritycrypto "github.com/AviaryDevs/solovey-backend/security/crypto"
+	"github.com/AviaryDevs/solovey-backend/storage/model"
+	dbsqlite "github.com/AviaryDevs/solovey-backend/storage/sqlite"
 )
 
 // SecretSettings supplies the narrow Product-owned secret operations required

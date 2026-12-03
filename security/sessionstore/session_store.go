@@ -8,9 +8,9 @@ import (
 	"sync"
 	"time"
 
-	panelsecurity "github.com/MalenkiySolovey/solovey-backend/security"
-	"github.com/MalenkiySolovey/solovey-backend/storage/model"
-	dbsqlite "github.com/MalenkiySolovey/solovey-backend/storage/sqlite"
+	panelsecurity "github.com/AviaryDevs/solovey-backend/security"
+	"github.com/AviaryDevs/solovey-backend/storage/model"
+	dbsqlite "github.com/AviaryDevs/solovey-backend/storage/sqlite"
 	ginsessions "github.com/gin-contrib/sessions"
 	"github.com/gorilla/securecookie"
 	gsessions "github.com/gorilla/sessions"

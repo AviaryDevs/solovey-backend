@@ -6,7 +6,7 @@ import (
 	"net/url"
 	"strings"
 
-	"github.com/MalenkiySolovey/solovey-backend/security/ssrf"
+	"github.com/AviaryDevs/solovey-backend/security/ssrf"
 )
 
 func ValidateOptionalHTTPURL(value string) error {

@@ -3,7 +3,7 @@ package datalifecycle
 import (
 	"context"
 	"errors"
-	"github.com/MalenkiySolovey/solovey-backend/actions"
+	"github.com/AviaryDevs/solovey-backend/actions"
 	"gorm.io/gorm"
 	"strings"
 	"testing"

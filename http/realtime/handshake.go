@@ -2,16 +2,16 @@ package realtimehttp
 
 import (
 	"errors"
-	"github.com/MalenkiySolovey/solovey-backend/audit"
-	panelsecurity "github.com/MalenkiySolovey/solovey-backend/security"
-	securitycrypto "github.com/MalenkiySolovey/solovey-backend/security/crypto"
+	"github.com/AviaryDevs/solovey-backend/audit"
+	panelsecurity "github.com/AviaryDevs/solovey-backend/security"
+	securitycrypto "github.com/AviaryDevs/solovey-backend/security/crypto"
 	"net/http"
 	"strconv"
 	"strings"
 	stdatomic "sync/atomic"
 	"time"
 
-	"github.com/MalenkiySolovey/solovey-backend/http/ratelimit"
+	"github.com/AviaryDevs/solovey-backend/http/ratelimit"
 
 	"github.com/gin-gonic/gin"
 )

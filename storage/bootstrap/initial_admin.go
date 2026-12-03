@@ -6,7 +6,7 @@ import (
 	"path/filepath"
 	"strings"
 
-	storagesqlite "github.com/MalenkiySolovey/solovey-backend/storage/sqlite"
+	storagesqlite "github.com/AviaryDevs/solovey-backend/storage/sqlite"
 )
 
 const InitialAdminPasswordFile = "initial-admin.txt"

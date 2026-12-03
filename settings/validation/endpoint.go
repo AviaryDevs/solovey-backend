@@ -2,7 +2,7 @@ package validation
 
 import (
 	"fmt"
-	settingcatalog "github.com/MalenkiySolovey/solovey-backend/settings/catalog"
+	settingcatalog "github.com/AviaryDevs/solovey-backend/settings/catalog"
 )
 
 func ValidateEndpointSettingInput(key string, value string, fileExists func(path string) error) error {

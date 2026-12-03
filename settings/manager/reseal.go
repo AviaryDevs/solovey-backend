@@ -1,8 +1,8 @@
 package manager
 
 import (
-	settingscrypto "github.com/MalenkiySolovey/solovey-backend/settings/crypto"
-	settingsstore "github.com/MalenkiySolovey/solovey-backend/settings/store"
+	settingscrypto "github.com/AviaryDevs/solovey-backend/settings/crypto"
+	settingsstore "github.com/AviaryDevs/solovey-backend/settings/store"
 	"gorm.io/gorm"
 )
 

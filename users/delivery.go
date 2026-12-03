@@ -4,9 +4,9 @@ import (
 	"bytes"
 	"encoding/json"
 
-	clientfacts "github.com/MalenkiySolovey/solovey-host/subscriptions/clientfacts"
-	"github.com/MalenkiySolovey/solovey-backend/storage/model"
-	"github.com/MalenkiySolovey/solovey-backend/users/credentials"
+	"github.com/AviaryDevs/solovey-backend/storage/model"
+	"github.com/AviaryDevs/solovey-backend/users/credentials"
+	clientfacts "github.com/AviaryDevs/solovey-host/subscriptions/clientfacts"
 
 	"gorm.io/gorm"
 )

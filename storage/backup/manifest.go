@@ -9,16 +9,16 @@ import (
 	"encoding/json"
 	"errors"
 	"fmt"
-	dbschema "github.com/MalenkiySolovey/solovey-backend/storage/schema"
+	dbschema "github.com/AviaryDevs/solovey-backend/storage/schema"
 	"io"
 	"sort"
 	"strings"
 	"time"
 
-	"github.com/MalenkiySolovey/solovey-backend/storage/durableowner"
-	"github.com/MalenkiySolovey/solovey-backend/storage/model"
-	dbsqlite "github.com/MalenkiySolovey/solovey-backend/storage/sqlite"
-	"github.com/MalenkiySolovey/solovey-backend/storage/sqliteident"
+	"github.com/AviaryDevs/solovey-backend/storage/durableowner"
+	"github.com/AviaryDevs/solovey-backend/storage/model"
+	dbsqlite "github.com/AviaryDevs/solovey-backend/storage/sqlite"
+	"github.com/AviaryDevs/solovey-backend/storage/sqliteident"
 	"gorm.io/gorm"
 )
 

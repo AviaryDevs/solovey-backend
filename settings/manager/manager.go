@@ -5,10 +5,10 @@ import (
 	"errors"
 
 	"fmt"
-	settingcatalog "github.com/MalenkiySolovey/solovey-backend/settings/catalog"
-	settingsschema "github.com/MalenkiySolovey/solovey-backend/settings/schema"
-	settingsstore "github.com/MalenkiySolovey/solovey-backend/settings/store"
-	"github.com/MalenkiySolovey/solovey-backend/storage/model"
+	settingcatalog "github.com/AviaryDevs/solovey-backend/settings/catalog"
+	settingsschema "github.com/AviaryDevs/solovey-backend/settings/schema"
+	settingsstore "github.com/AviaryDevs/solovey-backend/settings/store"
+	"github.com/AviaryDevs/solovey-backend/storage/model"
 	"gorm.io/gorm"
 )
 

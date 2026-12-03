@@ -1,8 +1,8 @@
 package users
 
 import (
-	shared "github.com/MalenkiySolovey/solovey-host/subscriptions/clientfacts"
-	"github.com/MalenkiySolovey/solovey-backend/storage/model"
+	"github.com/AviaryDevs/solovey-backend/storage/model"
+	shared "github.com/AviaryDevs/solovey-host/subscriptions/clientfacts"
 	"gorm.io/gorm"
 )
 

@@ -3,7 +3,7 @@ package response
 import (
 	"net/http"
 
-	"github.com/MalenkiySolovey/solovey-host/redact"
+	"github.com/AviaryDevs/solovey-host/redact"
 	"github.com/gin-gonic/gin"
 )
 

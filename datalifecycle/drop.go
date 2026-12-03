@@ -14,11 +14,11 @@ import (
 	"sync"
 	"time"
 
-	componentmanifest "github.com/MalenkiySolovey/solovey-host/componenthost/manifest"
-	operationcoordination "github.com/MalenkiySolovey/solovey-backend/operations/coordination"
-	dbbackup "github.com/MalenkiySolovey/solovey-backend/storage/backup"
-	"github.com/MalenkiySolovey/solovey-backend/storage/durableowner"
-	"github.com/MalenkiySolovey/solovey-backend/storage/model"
+	operationcoordination "github.com/AviaryDevs/solovey-backend/operations/coordination"
+	dbbackup "github.com/AviaryDevs/solovey-backend/storage/backup"
+	"github.com/AviaryDevs/solovey-backend/storage/durableowner"
+	"github.com/AviaryDevs/solovey-backend/storage/model"
+	componentmanifest "github.com/AviaryDevs/solovey-host/componenthost/manifest"
 	"gorm.io/gorm"
 )
 

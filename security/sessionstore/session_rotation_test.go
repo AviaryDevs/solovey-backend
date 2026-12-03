@@ -4,7 +4,7 @@ import (
 	"net/http"
 	"testing"
 
-	panelsecurity "github.com/MalenkiySolovey/solovey-backend/security"
+	panelsecurity "github.com/AviaryDevs/solovey-backend/security"
 	ginsessions "github.com/gin-contrib/sessions"
 	"github.com/gin-gonic/gin"
 )

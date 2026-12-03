@@ -1,7 +1,7 @@
 package auth
 
 import (
-	backendaudit "github.com/MalenkiySolovey/solovey-backend/audit"
+	backendaudit "github.com/AviaryDevs/solovey-backend/audit"
 	"strings"
 
 	"github.com/gin-gonic/gin"

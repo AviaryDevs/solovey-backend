@@ -6,13 +6,13 @@ import (
 	"fmt"
 	"strings"
 
-	"github.com/MalenkiySolovey/solovey-host/subscriptions/canonical"
-	backenduuid "github.com/MalenkiySolovey/solovey-backend/security/uuid"
-	entityidentity "github.com/MalenkiySolovey/solovey-backend/storage/entityidentity"
-	entityorder "github.com/MalenkiySolovey/solovey-backend/storage/entityorder"
-	"github.com/MalenkiySolovey/solovey-backend/storage/jsonvalue"
-	"github.com/MalenkiySolovey/solovey-backend/storage/model"
-	"github.com/MalenkiySolovey/solovey-backend/storage/saveidentity"
+	backenduuid "github.com/AviaryDevs/solovey-backend/security/uuid"
+	entityidentity "github.com/AviaryDevs/solovey-backend/storage/entityidentity"
+	entityorder "github.com/AviaryDevs/solovey-backend/storage/entityorder"
+	"github.com/AviaryDevs/solovey-backend/storage/jsonvalue"
+	"github.com/AviaryDevs/solovey-backend/storage/model"
+	"github.com/AviaryDevs/solovey-backend/storage/saveidentity"
+	"github.com/AviaryDevs/solovey-host/subscriptions/canonical"
 	"gorm.io/gorm"
 )
 

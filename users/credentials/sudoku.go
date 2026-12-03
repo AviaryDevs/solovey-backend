@@ -9,10 +9,10 @@ import (
 	"strings"
 
 	"filippo.io/edwards25519"
-	"github.com/MalenkiySolovey/solovey-host/secretref"
-	"github.com/MalenkiySolovey/solovey-backend/secrets/ownerdb"
-	"github.com/MalenkiySolovey/solovey-backend/storage/jsonvalue"
-	"github.com/MalenkiySolovey/solovey-backend/storage/model"
+	"github.com/AviaryDevs/solovey-backend/secrets/ownerdb"
+	"github.com/AviaryDevs/solovey-backend/storage/jsonvalue"
+	"github.com/AviaryDevs/solovey-backend/storage/model"
+	"github.com/AviaryDevs/solovey-host/secretref"
 
 	"gorm.io/gorm"
 )

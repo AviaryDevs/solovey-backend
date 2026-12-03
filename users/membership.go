@@ -3,8 +3,8 @@ package users
 import (
 	"bytes"
 	"encoding/json"
-	entityorder "github.com/MalenkiySolovey/solovey-backend/storage/entityorder"
-	"github.com/MalenkiySolovey/solovey-backend/storage/model"
+	entityorder "github.com/AviaryDevs/solovey-backend/storage/entityorder"
+	"github.com/AviaryDevs/solovey-backend/storage/model"
 	"gorm.io/gorm"
 )
 

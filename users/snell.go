@@ -3,10 +3,10 @@ package users
 import (
 	"encoding/json"
 	"errors"
-	"github.com/MalenkiySolovey/solovey-backend/users/credentials"
+	"github.com/AviaryDevs/solovey-backend/users/credentials"
 
-	backendcrypto "github.com/MalenkiySolovey/solovey-backend/security/crypto"
-	"github.com/MalenkiySolovey/solovey-backend/storage/model"
+	backendcrypto "github.com/AviaryDevs/solovey-backend/security/crypto"
+	"github.com/AviaryDevs/solovey-backend/storage/model"
 	"gorm.io/gorm"
 )
 

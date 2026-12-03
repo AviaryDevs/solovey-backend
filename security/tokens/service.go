@@ -12,10 +12,10 @@ import (
 	"sync"
 	"time"
 
-	panelsecurity "github.com/MalenkiySolovey/solovey-backend/security"
-	backendcrypto "github.com/MalenkiySolovey/solovey-backend/security/crypto"
-	"github.com/MalenkiySolovey/solovey-backend/storage/model"
-	dbsqlite "github.com/MalenkiySolovey/solovey-backend/storage/sqlite"
+	panelsecurity "github.com/AviaryDevs/solovey-backend/security"
+	backendcrypto "github.com/AviaryDevs/solovey-backend/security/crypto"
+	"github.com/AviaryDevs/solovey-backend/storage/model"
+	dbsqlite "github.com/AviaryDevs/solovey-backend/storage/sqlite"
 )
 
 // InstallSaltProvider supplies the existing settings owner without a Product runtime.

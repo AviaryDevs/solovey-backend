@@ -4,8 +4,8 @@ import (
 	"context"
 	"fmt"
 
-	"github.com/MalenkiySolovey/solovey-backend/storage/hooks"
-	dbsqlite "github.com/MalenkiySolovey/solovey-backend/storage/sqlite"
+	"github.com/AviaryDevs/solovey-backend/storage/hooks"
+	dbsqlite "github.com/AviaryDevs/solovey-backend/storage/sqlite"
 )
 
 type importPostAction struct {

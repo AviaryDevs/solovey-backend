@@ -2,9 +2,9 @@ package accounting
 
 import (
 	"fmt"
-	entitytypes "github.com/MalenkiySolovey/solovey-backend/entityidentity"
-	"github.com/MalenkiySolovey/solovey-backend/storage/model"
-	dbsqlite "github.com/MalenkiySolovey/solovey-backend/storage/sqlite"
+	entitytypes "github.com/AviaryDevs/solovey-backend/entityidentity"
+	"github.com/AviaryDevs/solovey-backend/storage/model"
+	dbsqlite "github.com/AviaryDevs/solovey-backend/storage/sqlite"
 	"testing"
 )
 

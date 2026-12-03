@@ -3,7 +3,7 @@ package validation
 import (
 	"testing"
 
-	settingcatalog "github.com/MalenkiySolovey/solovey-backend/settings/catalog"
+	settingcatalog "github.com/AviaryDevs/solovey-backend/settings/catalog"
 )
 
 func TestValidateIssuableIP(t *testing.T) {

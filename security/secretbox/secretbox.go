@@ -8,7 +8,7 @@ import (
 	"strings"
 
 	"errors"
-	backendcrypto "github.com/MalenkiySolovey/solovey-backend/security/crypto"
+	backendcrypto "github.com/AviaryDevs/solovey-backend/security/crypto"
 )
 
 const Prefix = "sbox:v1:"

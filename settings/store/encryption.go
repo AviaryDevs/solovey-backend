@@ -7,9 +7,9 @@ import (
 	"sort"
 	"strings"
 
-	"github.com/MalenkiySolovey/solovey-backend/security/secretbox"
-	settingscrypto "github.com/MalenkiySolovey/solovey-backend/settings/crypto"
-	"github.com/MalenkiySolovey/solovey-backend/storage/model"
+	"github.com/AviaryDevs/solovey-backend/security/secretbox"
+	settingscrypto "github.com/AviaryDevs/solovey-backend/settings/crypto"
+	"github.com/AviaryDevs/solovey-backend/storage/model"
 	"gorm.io/gorm"
 )
 

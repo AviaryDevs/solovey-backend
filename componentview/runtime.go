@@ -1,6 +1,6 @@
 package componentview
 
-import "github.com/MalenkiySolovey/solovey-host/componenthost/manifest"
+import "github.com/AviaryDevs/solovey-host/componenthost/manifest"
 
 // RuntimeInventory is the existing installed-only API inventory. Catalog
 // installation candidates remain the separate Inventory projection.

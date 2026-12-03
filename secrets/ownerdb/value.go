@@ -8,12 +8,12 @@ import (
 	"fmt"
 	"time"
 
-	"github.com/MalenkiySolovey/solovey-host/secretref"
-	auditrecord "github.com/MalenkiySolovey/solovey-backend/audit/record"
-	"github.com/MalenkiySolovey/solovey-backend/secrets/ownedvalue"
-	"github.com/MalenkiySolovey/solovey-backend/security/secretbox"
-	settingscrypto "github.com/MalenkiySolovey/solovey-backend/settings/crypto"
-	settingsstore "github.com/MalenkiySolovey/solovey-backend/settings/store"
+	auditrecord "github.com/AviaryDevs/solovey-backend/audit/record"
+	"github.com/AviaryDevs/solovey-backend/secrets/ownedvalue"
+	"github.com/AviaryDevs/solovey-backend/security/secretbox"
+	settingscrypto "github.com/AviaryDevs/solovey-backend/settings/crypto"
+	settingsstore "github.com/AviaryDevs/solovey-backend/settings/store"
+	"github.com/AviaryDevs/solovey-host/secretref"
 	"gorm.io/gorm"
 )
 

@@ -13,9 +13,9 @@ import (
 	"sync"
 	"time"
 
-	"github.com/MalenkiySolovey/solovey-backend/storage/hooks"
-	"github.com/MalenkiySolovey/solovey-backend/storage/restorestate"
-	dbsqlite "github.com/MalenkiySolovey/solovey-backend/storage/sqlite"
+	"github.com/AviaryDevs/solovey-backend/storage/hooks"
+	"github.com/AviaryDevs/solovey-backend/storage/restorestate"
+	dbsqlite "github.com/AviaryDevs/solovey-backend/storage/sqlite"
 	"gorm.io/gorm"
 )
 

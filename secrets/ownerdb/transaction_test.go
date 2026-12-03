@@ -8,9 +8,9 @@ import (
 	"path/filepath"
 	"testing"
 
-	"github.com/MalenkiySolovey/solovey-host/secretref"
-	settingsstore "github.com/MalenkiySolovey/solovey-backend/settings/store"
-	"github.com/MalenkiySolovey/solovey-backend/storage/model"
+	settingsstore "github.com/AviaryDevs/solovey-backend/settings/store"
+	"github.com/AviaryDevs/solovey-backend/storage/model"
+	"github.com/AviaryDevs/solovey-host/secretref"
 	"gorm.io/driver/sqlite"
 	"gorm.io/gorm"
 )

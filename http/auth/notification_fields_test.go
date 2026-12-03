@@ -8,7 +8,7 @@ import (
 	"testing"
 	"time"
 
-	panelsecurity "github.com/MalenkiySolovey/solovey-backend/security"
+	panelsecurity "github.com/AviaryDevs/solovey-backend/security"
 	"github.com/gin-gonic/gin"
 )
 

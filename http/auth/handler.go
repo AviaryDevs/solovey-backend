@@ -5,8 +5,8 @@ import (
 	"net/http"
 	"time"
 
-	panelsecurity "github.com/MalenkiySolovey/solovey-backend/security"
-	clientidentity "github.com/MalenkiySolovey/solovey-backend/security/clientidentity"
+	panelsecurity "github.com/AviaryDevs/solovey-backend/security"
+	clientidentity "github.com/AviaryDevs/solovey-backend/security/clientidentity"
 	"github.com/gin-gonic/gin"
 )
 

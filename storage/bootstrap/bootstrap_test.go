@@ -10,8 +10,8 @@ import (
 	"strings"
 	"testing"
 
-	passwordutil "github.com/MalenkiySolovey/solovey-backend/security/password"
-	"github.com/MalenkiySolovey/solovey-backend/storage/model"
+	passwordutil "github.com/AviaryDevs/solovey-backend/security/password"
+	"github.com/AviaryDevs/solovey-backend/storage/model"
 	"gorm.io/driver/sqlite"
 	"gorm.io/gorm"
 	"gorm.io/gorm/logger"

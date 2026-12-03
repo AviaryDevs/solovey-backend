@@ -3,7 +3,7 @@ package durableowner
 import (
 	"testing"
 
-	componentmanifest "github.com/MalenkiySolovey/solovey-host/componenthost/manifest"
+	componentmanifest "github.com/AviaryDevs/solovey-host/componenthost/manifest"
 )
 
 func TestCatalogReturnsImmutableCopiesAndRejectsContractDrift(t *testing.T) {

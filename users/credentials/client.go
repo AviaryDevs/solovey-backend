@@ -8,13 +8,13 @@ import (
 	"encoding/json"
 	"errors"
 
-	"github.com/MalenkiySolovey/solovey-host/secretref"
-	clientfacts "github.com/MalenkiySolovey/solovey-host/subscriptions/clientfacts"
-	"github.com/MalenkiySolovey/solovey-backend/secrets/ownerdb"
-	"github.com/MalenkiySolovey/solovey-backend/storage/jsonvalue"
-	clientdevices "github.com/MalenkiySolovey/solovey-backend/users/devices"
+	"github.com/AviaryDevs/solovey-backend/secrets/ownerdb"
+	"github.com/AviaryDevs/solovey-backend/storage/jsonvalue"
+	clientdevices "github.com/AviaryDevs/solovey-backend/users/devices"
+	"github.com/AviaryDevs/solovey-host/secretref"
+	clientfacts "github.com/AviaryDevs/solovey-host/subscriptions/clientfacts"
 
-	"github.com/MalenkiySolovey/solovey-backend/security/secretbox"
+	"github.com/AviaryDevs/solovey-backend/security/secretbox"
 	"gorm.io/gorm"
 )
 

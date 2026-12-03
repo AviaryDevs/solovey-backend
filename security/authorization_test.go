@@ -13,12 +13,12 @@ import (
 	"testing"
 	"time"
 
-	panelsecurity "github.com/MalenkiySolovey/solovey-backend/security"
-	"github.com/MalenkiySolovey/solovey-backend/security/mfa"
-	"github.com/MalenkiySolovey/solovey-backend/security/stepup"
-	"github.com/MalenkiySolovey/solovey-backend/security/totp"
-	"github.com/MalenkiySolovey/solovey-backend/storage/model"
-	dbsqlite "github.com/MalenkiySolovey/solovey-backend/storage/sqlite"
+	panelsecurity "github.com/AviaryDevs/solovey-backend/security"
+	"github.com/AviaryDevs/solovey-backend/security/mfa"
+	"github.com/AviaryDevs/solovey-backend/security/stepup"
+	"github.com/AviaryDevs/solovey-backend/security/totp"
+	"github.com/AviaryDevs/solovey-backend/storage/model"
+	dbsqlite "github.com/AviaryDevs/solovey-backend/storage/sqlite"
 
 	"gorm.io/gorm"
 )

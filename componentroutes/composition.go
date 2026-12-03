@@ -6,10 +6,10 @@ import (
 	"errors"
 	"time"
 
-	hostports "github.com/MalenkiySolovey/solovey-host/componenthost"
-	"github.com/MalenkiySolovey/solovey-backend/actions"
-	"github.com/MalenkiySolovey/solovey-backend/componentview"
-	clientidentity "github.com/MalenkiySolovey/solovey-backend/security/clientidentity"
+	"github.com/AviaryDevs/solovey-backend/actions"
+	"github.com/AviaryDevs/solovey-backend/componentview"
+	clientidentity "github.com/AviaryDevs/solovey-backend/security/clientidentity"
+	hostports "github.com/AviaryDevs/solovey-host/componenthost"
 	"github.com/gin-gonic/gin"
 )
 

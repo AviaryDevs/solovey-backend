@@ -12,9 +12,9 @@ import (
 	"testing"
 	"time"
 
-	componentmanifest "github.com/MalenkiySolovey/solovey-host/componenthost/manifest"
-	"github.com/MalenkiySolovey/solovey-backend/storage/durableowner"
-	"github.com/MalenkiySolovey/solovey-backend/storage/model"
+	"github.com/AviaryDevs/solovey-backend/storage/durableowner"
+	"github.com/AviaryDevs/solovey-backend/storage/model"
+	componentmanifest "github.com/AviaryDevs/solovey-host/componenthost/manifest"
 	"gorm.io/driver/sqlite"
 	"gorm.io/gorm"
 )

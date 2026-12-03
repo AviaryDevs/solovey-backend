@@ -3,8 +3,8 @@ package datalifecycle
 import (
 	"context"
 	"errors"
-	componentmanifest "github.com/MalenkiySolovey/solovey-host/componenthost/manifest"
-	dbbackup "github.com/MalenkiySolovey/solovey-backend/storage/backup"
+	dbbackup "github.com/AviaryDevs/solovey-backend/storage/backup"
+	componentmanifest "github.com/AviaryDevs/solovey-host/componenthost/manifest"
 	"gorm.io/gorm"
 	"io"
 	"time"

@@ -3,13 +3,13 @@ package datalifecycle
 import (
 	"context"
 	"errors"
-	"github.com/MalenkiySolovey/solovey-backend/actions"
+	"github.com/AviaryDevs/solovey-backend/actions"
 	"io"
 	"strings"
 
-	operationcoordination "github.com/MalenkiySolovey/solovey-backend/operations/coordination"
-	dbbackup "github.com/MalenkiySolovey/solovey-backend/storage/backup"
-	"github.com/MalenkiySolovey/solovey-backend/storage/model"
+	operationcoordination "github.com/AviaryDevs/solovey-backend/operations/coordination"
+	dbbackup "github.com/AviaryDevs/solovey-backend/storage/backup"
+	"github.com/AviaryDevs/solovey-backend/storage/model"
 	"gorm.io/gorm"
 )
 

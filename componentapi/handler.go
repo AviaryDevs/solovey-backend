@@ -3,12 +3,12 @@ package componentapi
 import (
 	"net/http"
 
-	"github.com/MalenkiySolovey/solovey-backend/actions"
-	backendaudit "github.com/MalenkiySolovey/solovey-backend/audit"
-	"github.com/MalenkiySolovey/solovey-backend/componentview"
-	"github.com/MalenkiySolovey/solovey-backend/security/uuid"
-	"github.com/MalenkiySolovey/solovey-host/componenthost/manifest"
-	"github.com/MalenkiySolovey/solovey-host/operationref"
+	"github.com/AviaryDevs/solovey-backend/actions"
+	backendaudit "github.com/AviaryDevs/solovey-backend/audit"
+	"github.com/AviaryDevs/solovey-backend/componentview"
+	"github.com/AviaryDevs/solovey-backend/security/uuid"
+	"github.com/AviaryDevs/solovey-host/componenthost/manifest"
+	"github.com/AviaryDevs/solovey-host/operationref"
 	"github.com/gin-gonic/gin"
 )
 

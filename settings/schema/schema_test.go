@@ -4,7 +4,7 @@ import (
 	"reflect"
 	"testing"
 
-	settingcatalog "github.com/MalenkiySolovey/solovey-backend/settings/catalog"
+	settingcatalog "github.com/AviaryDevs/solovey-backend/settings/catalog"
 )
 
 func TestSchemaCopiesInputAndExposesKeyProperties(t *testing.T) {

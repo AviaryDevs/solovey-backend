@@ -5,7 +5,7 @@ import (
 	"net/url"
 	"strings"
 
-	clientidentity "github.com/MalenkiySolovey/solovey-backend/security/clientidentity"
+	clientidentity "github.com/AviaryDevs/solovey-backend/security/clientidentity"
 )
 
 func WebSocketOriginAllowed(originHeader, requestHost, _ string) (bool, string) {

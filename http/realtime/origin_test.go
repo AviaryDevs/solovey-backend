@@ -4,7 +4,7 @@ import (
 	"net/http/httptest"
 	"testing"
 
-	clientidentity "github.com/MalenkiySolovey/solovey-backend/security/clientidentity"
+	clientidentity "github.com/AviaryDevs/solovey-backend/security/clientidentity"
 )
 
 func TestOriginAllowedV1DirectAuthorityMatrix(t *testing.T) {

@@ -3,7 +3,7 @@ package validation
 import (
 	"testing"
 
-	"github.com/MalenkiySolovey/solovey-backend/settings/catalog"
+	"github.com/AviaryDevs/solovey-backend/settings/catalog"
 )
 
 func TestClashUDPSettingDistinguishesAbsentTrueAndFalse(t *testing.T) {

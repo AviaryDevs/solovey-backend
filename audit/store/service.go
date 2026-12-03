@@ -6,9 +6,9 @@ import (
 	"errors"
 	"time"
 
-	auditrecord "github.com/MalenkiySolovey/solovey-backend/audit/record"
-	"github.com/MalenkiySolovey/solovey-backend/storage/model"
-	dbsqlite "github.com/MalenkiySolovey/solovey-backend/storage/sqlite"
+	auditrecord "github.com/AviaryDevs/solovey-backend/audit/record"
+	"github.com/AviaryDevs/solovey-backend/storage/model"
+	dbsqlite "github.com/AviaryDevs/solovey-backend/storage/sqlite"
 )
 
 const (

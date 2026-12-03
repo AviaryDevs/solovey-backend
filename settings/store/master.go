@@ -3,8 +3,8 @@ package store
 import (
 	"errors"
 
-	backendcrypto "github.com/MalenkiySolovey/solovey-backend/security/crypto"
-	settingcatalog "github.com/MalenkiySolovey/solovey-backend/settings/catalog"
+	backendcrypto "github.com/AviaryDevs/solovey-backend/security/crypto"
+	settingcatalog "github.com/AviaryDevs/solovey-backend/settings/catalog"
 	"gorm.io/gorm"
 )
 

@@ -8,9 +8,9 @@ import (
 	"strings"
 	"testing"
 
-	"github.com/MalenkiySolovey/solovey-backend/actions"
-	"github.com/MalenkiySolovey/solovey-backend/componentview"
-	"github.com/MalenkiySolovey/solovey-host/componenthost/manifest"
+	"github.com/AviaryDevs/solovey-backend/actions"
+	"github.com/AviaryDevs/solovey-backend/componentview"
+	"github.com/AviaryDevs/solovey-host/componenthost/manifest"
 	"github.com/gin-gonic/gin"
 )
 

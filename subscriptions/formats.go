@@ -2,7 +2,7 @@ package subscriptions
 
 import (
 	"errors"
-	subserver "github.com/MalenkiySolovey/solovey-backend/subscriptions/server"
+	subserver "github.com/AviaryDevs/solovey-backend/subscriptions/server"
 	"strconv"
 	"time"
 )

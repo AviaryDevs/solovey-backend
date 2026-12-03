@@ -5,8 +5,8 @@ import (
 	"sync"
 	"time"
 
-	dbhooks "github.com/MalenkiySolovey/solovey-backend/storage/hooks"
-	subserver "github.com/MalenkiySolovey/solovey-backend/subscriptions/server"
+	dbhooks "github.com/AviaryDevs/solovey-backend/storage/hooks"
+	subserver "github.com/AviaryDevs/solovey-backend/subscriptions/server"
 )
 
 const subscriptionOutputCacheMaxEntries = 4096

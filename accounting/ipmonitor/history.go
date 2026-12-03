@@ -1,7 +1,7 @@
 package ipmonitor
 
 import (
-	"github.com/MalenkiySolovey/solovey-backend/storage/model"
+	"github.com/AviaryDevs/solovey-backend/storage/model"
 )
 
 func History(clientName string, limit int) ([]model.ClientIP, error) {

@@ -2,8 +2,8 @@ package validation
 
 import (
 	"errors"
-	"github.com/MalenkiySolovey/solovey-host/subscriptions/canonical"
-	settingcatalog "github.com/MalenkiySolovey/solovey-backend/settings/catalog"
+	settingcatalog "github.com/AviaryDevs/solovey-backend/settings/catalog"
+	"github.com/AviaryDevs/solovey-host/subscriptions/canonical"
 )
 
 type SubscriptionPaths struct {

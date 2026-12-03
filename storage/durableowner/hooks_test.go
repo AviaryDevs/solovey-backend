@@ -4,7 +4,7 @@ import (
 	"context"
 	"testing"
 
-	componentmanifest "github.com/MalenkiySolovey/solovey-host/componenthost/manifest"
+	componentmanifest "github.com/AviaryDevs/solovey-host/componenthost/manifest"
 	"gorm.io/driver/sqlite"
 	"gorm.io/gorm"
 )

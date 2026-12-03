@@ -2,7 +2,7 @@ package auth
 
 import (
 	"context"
-	panelsecurity "github.com/MalenkiySolovey/solovey-backend/security"
+	panelsecurity "github.com/AviaryDevs/solovey-backend/security"
 )
 
 // UserCommands is the account/token method set actually consumed by these

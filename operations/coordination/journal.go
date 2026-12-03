@@ -3,7 +3,7 @@ package operationcoordination
 import (
 	"context"
 	"errors"
-	canonical "github.com/MalenkiySolovey/solovey-host/operationref"
+	canonical "github.com/AviaryDevs/solovey-host/operationref"
 	"strconv"
 )
 
