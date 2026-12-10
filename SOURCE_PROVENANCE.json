@@ -2322,7 +2322,8 @@
       "sourceSHA256": "fd6acb81a1fae5ca204c3c245e930053feae56bb51aa3ceb3146370860fa9673",
       "output": "storage/jsonvalue/shape.go",
       "outputSHA256": "fd6acb81a1fae5ca204c3c245e930053feae56bb51aa3ceb3146370860fa9673",
-      "adaptation": "canonical Backend self-import prefix only"
+      "adaptation": "canonical Backend self-import prefix only",
+      "retired": true
     },
     {
       "source": "backend/storage/jsonvalue/shape_test.go",
@@ -2330,7 +2331,8 @@
       "sourceSHA256": "a0b1ddfa4604f9627e262e40938897dc59ba7b2649a0bd186aaf0817042d9f8e",
       "output": "storage/jsonvalue/shape_test.go",
       "outputSHA256": "a0b1ddfa4604f9627e262e40938897dc59ba7b2649a0bd186aaf0817042d9f8e",
-      "adaptation": "canonical Backend self-import prefix only"
+      "adaptation": "canonical Backend self-import prefix only",
+      "retired": true
     },
     {
       "source": "backend/storage/jsonvalue/strict.go",
@@ -2338,7 +2340,8 @@
       "sourceSHA256": "9a4bd0e063b4054fc027356128025941df2dca42896eeaaa1e70bc62e423318f",
       "output": "storage/jsonvalue/strict.go",
       "outputSHA256": "9a4bd0e063b4054fc027356128025941df2dca42896eeaaa1e70bc62e423318f",
-      "adaptation": "canonical Backend self-import prefix only"
+      "adaptation": "canonical Backend self-import prefix only",
+      "retired": true
     },
     {
       "source": "backend/storage/jsonvalue/strict_test.go",
@@ -2346,7 +2349,8 @@
       "sourceSHA256": "43f933c3737c4ba319e0c6334fb005c1852372cef1686bbb39a4df72d512f8a6",
       "output": "storage/jsonvalue/strict_test.go",
       "outputSHA256": "43f933c3737c4ba319e0c6334fb005c1852372cef1686bbb39a4df72d512f8a6",
-      "adaptation": "canonical Backend self-import prefix only"
+      "adaptation": "canonical Backend self-import prefix only",
+      "retired": true
     },
     {
       "source": "backend/storage/migration/authority_test.go",
