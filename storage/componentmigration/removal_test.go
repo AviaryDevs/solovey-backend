@@ -1,4 +1,4 @@
-package migrations
+package componentmigration
 
 import (
 	"path/filepath"

@@ -1,62 +1,48 @@
-package migrations
+package componentmigration
 
 import (
 	"crypto/sha256"
 	"encoding/hex"
-	"encoding/json"
 	"errors"
 	"fmt"
 	"sync"
 	"time"
 
 	"github.com/AviaryDevs/solovey-backend/storage/model"
-	"github.com/AviaryDevs/solovey-ui/componenthost/installstate"
-	"github.com/AviaryDevs/solovey-ui/internal/components/manifest"
+	hostmanifest "github.com/AviaryDevs/solovey-host/componenthost/manifest"
+	hostmigrations "github.com/AviaryDevs/solovey-host/componenthost/migrations"
 	"gorm.io/gorm"
 	"gorm.io/gorm/clause"
 )
 
 const ScopeComponent = "component"
 
+// InstalledOwner is the small durable projection required when an installed
+// component has no owner implementation in the current binary. Product owns
+// the source of this projection; Backend owns its journal persistence.
+type InstalledOwner struct {
+	ID       string
+	Delivery string
+}
+
+type Step = hostmigrations.Step
+
 var journalAdmission = struct {
 	sync.Mutex
 	active map[string]struct{}
 }{active: map[string]struct{}{}}
 
-type Step struct {
-	OwnerID  string
-	StepID   string
-	Checksum string
-	Version  string
-}
-
-func StepFor(item manifest.Manifest) (Step, error) {
-	item = item.Normalized()
-	if err := item.Validate(); err != nil {
-		return Step{}, err
-	}
-	checksum := item.Database.MigrationChecksum
-	version := item.Database.MigrationVersion
-	if checksum == "" {
-		data, _ := json.Marshal(struct{ ID, Version, Delivery string }{item.ID, item.Version, string(item.Delivery)})
-		sum := sha256.Sum256(data)
-		checksum, version = hex.EncodeToString(sum[:]), item.Version
-	}
-	return Step{OwnerID: item.ID, StepID: "component-schema:" + version,
-		Checksum: checksum, Version: version}, nil
-}
-
-func RecordUnavailableOwner(db *gorm.DB, item installstate.InstalledComponent) error {
+func RecordUnavailableOwner(db *gorm.DB, item InstalledOwner) error {
 	if db == nil {
 		return errors.New("component migration journal database is not initialized")
 	}
-	if err := manifest.ValidateID(item.ID); err != nil {
+	if err := hostmanifest.ValidateID(item.ID); err != nil {
 		return err
 	}
 	now := time.Now().Unix()
-	digest := sha256.Sum256([]byte(item.ID + ":" + string(item.Delivery) + ":unavailable"))
+	digest := sha256.Sum256([]byte(item.ID + ":" + item.Delivery + ":unavailable"))
 	row := model.MigrationJournal{Scope: ScopeComponent, OwnerID: item.ID, StepID: "installed-owner-availability",
-		Checksum: hex.EncodeToString(digest[:]), State: "RECOVERY_REQUIRED", CompatibilityState: "OWNER_UNAVAILABLE",
+		Checksum: hex.EncodeToString(digest[:]), State: hostmigrations.RecoveryRequired, CompatibilityState: "OWNER_UNAVAILABLE",
 		ErrorCode: "installed_owner_unavailable", DropState: "BLOCKED", StartedAt: now, FinishedAt: now, UpdatedAt: now}
 	return db.Clauses(clause.OnConflict{Columns: []clause.Column{{Name: "scope"}, {Name: "owner_id"}, {Name: "step_id"}},
 		DoUpdates: clause.Assignments(map[string]any{"checksum": row.Checksum, "state": row.State,
@@ -65,8 +51,8 @@ func RecordUnavailableOwner(db *gorm.DB, item installstate.InstalledComponent) e
 }
 
 func BeginStep(db *gorm.DB, step Step) (bool, error) {
-	if db == nil || step.OwnerID == "" || step.StepID == "" || len(step.Checksum) != 64 {
-		return false, errors.New("component migration step is invalid")
+	if db == nil || !step.Valid() {
+		return false, hostmigrations.ErrInvalidStep
 	}
 	journalAdmission.Lock()
 	defer journalAdmission.Unlock()
@@ -82,8 +68,12 @@ func BeginStep(db *gorm.DB, step Step) (bool, error) {
 			First(&existing, "scope = ? AND owner_id = ? AND step_id = ?", ScopeComponent, step.OwnerID, step.StepID).Error
 		now := time.Now().Unix()
 		if errors.Is(err, gorm.ErrRecordNotFound) {
+			mode, status, decideErr := hostmigrations.Decide(step, nil)
+			if decideErr != nil || mode != hostmigrations.Start {
+				return errors.Join(decideErr, errors.New("new component migration step was not admitted"))
+			}
 			row := model.MigrationJournal{Scope: ScopeComponent, OwnerID: step.OwnerID, StepID: step.StepID, Checksum: step.Checksum,
-				State: "RUNNING", CompatibilityState: "COMPATIBLE", ErrorCode: "", DropState: "NOT_REQUESTED",
+				State: status.State, CompatibilityState: status.Compatibility, ErrorCode: status.ErrorCode, DropState: "NOT_REQUESTED",
 				StartedAt: now, UpdatedAt: now}
 			if err := tx.Create(&row).Error; err != nil {
 				return err
@@ -94,23 +84,20 @@ func BeginStep(db *gorm.DB, step Step) (bool, error) {
 		if err != nil {
 			return err
 		}
-		if existing.Checksum != step.Checksum {
-			if err := tx.Model(&existing).Updates(map[string]any{"state": "RECOVERY_REQUIRED", "compatibility_state": "CHECKSUM_MISMATCH",
-				"error_code": "migration_checksum_mismatch", "finished_at": now, "updated_at": now}).Error; err != nil {
-				return err
-			}
-			admissionErr = errors.New("component migration checksum changed")
-			return nil
+		mode, status, decideErr := hostmigrations.Decide(step, &hostmigrations.JournalEntry{Checksum: existing.Checksum, State: existing.State})
+		if decideErr != nil {
+			admissionErr = decideErr
+			return tx.Model(&existing).Updates(map[string]any{"state": status.State, "compatibility_state": status.Compatibility,
+				"error_code": status.ErrorCode, "finished_at": now, "updated_at": now}).Error
 		}
-		if existing.State == "APPLIED" {
+		switch mode {
+		case hostmigrations.Skip:
 			return nil
-		}
-		switch existing.State {
-		case "PENDING", "RUNNING", "FAILED", "RECOVERY_REQUIRED":
+		case hostmigrations.Retry:
 			result := tx.Model(&model.MigrationJournal{}).
 				Where("scope = ? AND owner_id = ? AND step_id = ? AND checksum = ? AND state = ?",
 					ScopeComponent, step.OwnerID, step.StepID, step.Checksum, existing.State).
-				Updates(map[string]any{"state": "RUNNING", "compatibility_state": "COMPATIBLE", "error_code": "",
+				Updates(map[string]any{"state": status.State, "compatibility_state": status.Compatibility, "error_code": status.ErrorCode,
 					"started_at": now, "finished_at": 0, "updated_at": now, "retry_count": gorm.Expr("retry_count + 1")})
 			if result.Error != nil {
 				return result.Error
@@ -121,12 +108,7 @@ func BeginStep(db *gorm.DB, step Step) (bool, error) {
 			run = true
 			return nil
 		default:
-			if err := tx.Model(&existing).Updates(map[string]any{"state": "RECOVERY_REQUIRED", "compatibility_state": "STATE_INVALID",
-				"error_code": "migration_state_invalid", "finished_at": now, "updated_at": now}).Error; err != nil {
-				return err
-			}
-			admissionErr = errors.New("component migration journal state is invalid")
-			return nil
+			return errors.New("component migration admission returned an unsupported disposition")
 		}
 	})
 	if err == nil && admissionErr == nil && run {
@@ -142,17 +124,15 @@ func FinishStep(db *gorm.DB, step Step, migrationErr error) error {
 		delete(journalAdmission.active, activeKey)
 		journalAdmission.Unlock()
 	}()
-	if db == nil {
+	if db == nil || !step.Valid() {
 		return errors.New("component migration journal database is not initialized")
 	}
-	state, errorCode := "APPLIED", ""
-	if migrationErr != nil {
-		state, errorCode = "FAILED", "component_migration_failed"
-	}
+	status := hostmigrations.Finished(migrationErr)
 	now := time.Now().Unix()
 	result := db.Model(&model.MigrationJournal{}).Where("scope = ? AND owner_id = ? AND step_id = ? AND checksum = ? AND state = ?",
-		ScopeComponent, step.OwnerID, step.StepID, step.Checksum, "RUNNING").Updates(map[string]any{
-		"state": state, "error_code": errorCode, "finished_at": now, "updated_at": now})
+		ScopeComponent, step.OwnerID, step.StepID, step.Checksum, hostmigrations.Running).Updates(map[string]any{
+		"state": status.State, "error_code": status.ErrorCode,
+		"finished_at": now, "updated_at": now})
 	if result.Error != nil {
 		return result.Error
 	}
@@ -162,16 +142,15 @@ func FinishStep(db *gorm.DB, step Step, migrationErr error) error {
 	return nil
 }
 
-// RecordValidationFailure retains an APPLIED owner's postcondition debt. It
-// never changes the accepted checksum or erases the installed owner.
 func RecordValidationFailure(db *gorm.DB, step Step) error {
-	if db == nil {
+	if db == nil || !step.Valid() {
 		return errors.New("component migration journal database is not initialized")
 	}
+	status := hostmigrations.FailedPostcondition()
 	result := db.Model(&model.MigrationJournal{}).
-		Where("scope = ? AND owner_id = ? AND step_id = ? AND checksum = ? AND state = ?", ScopeComponent, step.OwnerID, step.StepID, step.Checksum, "APPLIED").
-		Updates(map[string]any{"state": "RECOVERY_REQUIRED", "compatibility_state": "POSTCONDITION_FAILED",
-			"error_code": "component_schema_validation_failed", "updated_at": time.Now().Unix()})
+		Where("scope = ? AND owner_id = ? AND step_id = ? AND checksum = ? AND state = ?", ScopeComponent, step.OwnerID, step.StepID, step.Checksum, hostmigrations.Applied).
+		Updates(map[string]any{"state": status.State, "compatibility_state": status.Compatibility,
+			"error_code": status.ErrorCode, "updated_at": time.Now().Unix()})
 	if result.Error != nil {
 		return result.Error
 	}

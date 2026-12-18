@@ -1,17 +1,18 @@
-package migrations
+package componentmigration
 
 import (
 	"context"
 
 	"github.com/AviaryDevs/solovey-backend/storage/model"
-	"github.com/AviaryDevs/solovey-ui/internal/components/manifest"
+	hostmanifest "github.com/AviaryDevs/solovey-host/componenthost/manifest"
 	"gorm.io/gorm"
 )
 
-// RemovalBlocker keeps unfinished/failed migration ownership with the installed
-// component. Applied journal rows are history, not remaining owner data.
+// RemovalBlocker keeps unfinished/failed migration ownership with the
+// installed component. Applied journal rows are history, not remaining owner
+// data.
 func RemovalBlocker(ctx context.Context, db *gorm.DB, id string) string {
-	if ctx == nil || ctx.Err() != nil || db == nil || manifest.ValidateID(id) != nil {
+	if ctx == nil || ctx.Err() != nil || db == nil || hostmanifest.ValidateID(id) != nil {
 		return "component_migration_state_unavailable"
 	}
 	var tables int64

@@ -34,7 +34,14 @@ if(provenance.sourceRepository!==`https://${originalProductModule}`||!/^[a-f0-9]
 const selected=new Set();
 // New Backend-owned source is reviewed and pinned by the Backend Git tree,
 // not retroactively attributed to the historical Product export.
-const native=new Set(['storage/jsonvalue/compat.go','storage/jsonvalue/compat_test.go','storage/sqlite/transaction.go','storage/sqlite/transaction_test.go','users/entitlement/entitlement.go','users/entitlement/entitlement_test.go']);
+const native=new Set([
+ 'storage/jsonvalue/compat.go','storage/jsonvalue/compat_test.go','storage/sqlite/transaction.go','storage/sqlite/transaction_test.go',
+ 'users/entitlement/entitlement.go','users/entitlement/entitlement_test.go',
+ 'storage/componentmigration/journal.go','storage/componentmigration/journal_test.go',
+ 'storage/componentmigration/lifecycle.go','storage/componentmigration/lifecycle_test.go',
+ 'storage/componentmigration/removal.go','storage/componentmigration/removal_test.go',
+ 'storage/pressurejournal/repository.go','storage/pressurejournal/repository_test.go',
+]);
 for(const file of provenance.files){
  if(!file.output||file.output.includes('\\')||path.posix.normalize(file.output)!==file.output||file.output.startsWith('../')||path.isAbsolute(file.output)||selected.has(file.output))throw Error('Invalid source projection path');
  if(file.source!=='LICENSE'&&file.source!=='backend/'+file.output)throw Error('Source owner path differs');

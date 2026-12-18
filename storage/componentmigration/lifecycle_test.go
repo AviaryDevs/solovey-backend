@@ -1,4 +1,4 @@
-package migrations
+package componentmigration
 
 import (
 	"errors"
@@ -7,6 +7,7 @@ import (
 	"testing"
 
 	"github.com/AviaryDevs/solovey-backend/storage/model"
+	hostmigrations "github.com/AviaryDevs/solovey-host/componenthost/migrations"
 	"gorm.io/driver/sqlite"
 	"gorm.io/gorm"
 )
@@ -42,6 +43,9 @@ func TestComponentMigrationAdmissionRetriesInterruptionSeriallyAndPinsChecksum(t
 	if err := FinishStep(db, step, nil); err != nil {
 		t.Fatal(err)
 	}
+	if blocker := RemovalBlocker(t.Context(), db, step.OwnerID); blocker != "" {
+		t.Fatalf("finished compatible migration blocked removal: %s", blocker)
+	}
 	run, err = BeginStep(db, step)
 	if err != nil || run {
 		t.Fatalf("applied step replay run=%v err=%v", run, err)
@@ -55,7 +59,7 @@ func TestComponentMigrationAdmissionRetriesInterruptionSeriallyAndPinsChecksum(t
 	if err := db.First(&row, "scope=? AND owner_id=? AND step_id=?", ScopeComponent, step.OwnerID, step.StepID).Error; err != nil {
 		t.Fatal(err)
 	}
-	if row.State != "RECOVERY_REQUIRED" || row.CompatibilityState != "CHECKSUM_MISMATCH" || row.Checksum != step.Checksum {
+	if row.State != hostmigrations.RecoveryRequired || row.CompatibilityState != "CHECKSUM_MISMATCH" || row.Checksum != step.Checksum {
 		t.Fatalf("checksum drift posture=%#v", row)
 	}
 }

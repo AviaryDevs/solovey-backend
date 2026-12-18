@@ -1,4 +1,4 @@
-package migrations
+package componentmigration
 
 import (
 	"path/filepath"
@@ -6,7 +6,7 @@ import (
 	"time"
 
 	"github.com/AviaryDevs/solovey-backend/storage/model"
-	"github.com/AviaryDevs/solovey-ui/internal/components/manifest"
+	"github.com/AviaryDevs/solovey-host/componenthost/manifest"
 
 	"gorm.io/driver/sqlite"
 	"gorm.io/gorm"
